@@ -1,0 +1,29 @@
+* { box-sizing: border-box; }
+body { font-family: "Segoe UI", Arial, sans-serif; margin: 0; background: #f4f6f9; color: #333; }
+.container { max-width: 1200px; margin: 0 auto; padding: 30px; }
+.menu-nav { background: #0b5394; padding: 15px 30px; display: flex; align-items: center; gap: 22px; flex-wrap: wrap; box-shadow: 0 2px 5px #00000018; }
+.menu-nav h1 { color: #fff; margin: 0 20px 0 0; font-size: 20px; }
+.menu-nav a { color: #eaf3fb; text-decoration: none; font-weight: 600; }
+.menu-nav a:hover { color: #fff; text-decoration: underline; }
+h2 { color: #0b5394; margin: 0 0 18px; font-weight: 650; }
+p { margin: 0 0 20px; }
+table { width: 100%; border-collapse: collapse; background: #fff; margin: 15px 0 30px; box-shadow: 0 4px 10px #0000000b; }
+th { background: #0b5394; color: #fff; text-align: left; padding: 13px 15px; font-size: 14px; }
+td { padding: 12px 15px; border-bottom: 1px solid #e9eef3; font-size: 14px; }
+tbody tr:nth-child(even) { background: #f8fafc; }
+tbody tr:hover { background: #eef5fb; }
+td a { color: #0b5394; text-decoration: none; font-weight: 600; }
+td a:hover { text-decoration: underline; }
+td a.hapus { color: #c62828; }
+.btn-tambah, button, .btn-kembali { display: inline-block; border: 0; border-radius: 5px; padding: 10px 16px; background: #16834a; color: white; text-decoration: none; font-weight: 600; cursor: pointer; font-size: 14px; }
+.btn-tambah:hover, button:hover { background: #11683a; }
+.form-container { max-width: 720px; margin: 35px auto; background: #fff; border-radius: 9px; padding: 28px; box-shadow: 0 4px 18px #0000000c; }
+form label { display: block; margin: 15px 0 6px; font-weight: 600; color: #444; }
+input[type=text], input[type=email], select { width: 100%; padding: 11px 12px; border: 1px solid #ccd4dc; border-radius: 5px; font-size: 14px; background: white; }
+input:focus, select:focus { outline: 2px solid #b9d8f2; border-color: #0b5394; }
+.form-actions { margin-top: 22px; }
+.btn-kembali { background: #7f8c8d; margin-left: 8px; }
+.btn-kembali:hover { background: #616a6b; }
+.welcome { background: white; padding: 28px; border-radius: 8px; box-shadow: 0 4px 15px #0000000a; }
+.welcome p { color: #59636e; line-height: 1.7; }
+@media (max-width: 650px) { .container { padding: 18px; } .menu-nav { padding: 15px 18px; gap: 14px; } .menu-nav h1 { width: 100%; } table { display: block; overflow-x: auto; white-space: nowrap; } }
